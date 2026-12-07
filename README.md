@@ -61,6 +61,16 @@ Headless mode is configured for Chrome and Firefox. The test suite is configured
 - Submits each row and checks that the name, email, current address, and permanent address match the input.
 - Scrolls the Submit button into view before clicking to avoid page overlays.
 
+## Screenshots
+
+The Buttons page screenshot shows all three interactions and their confirmation messages:
+
+![DemoQA Buttons page with double-click, right-click, and dynamic-click confirmations](docs/screenshots/buttons-page.png)
+
+The Text Box screenshot shows a completed form and the submitted output:
+
+![DemoQA Text Box form and submitted output](docs/screenshots/text-box-submission.png)
+
 The CSV file includes a header row and must use these columns in order:
 
 ```csv
